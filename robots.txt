@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /src/
+
+Sitemap: https://ahmedabdelrhman23114-cyber.github.io/eman-mosad/sitemap.xml
